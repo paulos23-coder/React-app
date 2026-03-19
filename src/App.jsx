@@ -1,8 +1,14 @@
 import React from "react";
 import Header from "./heading";
+import Footer from "./footer";
 
 function App() {
-  return <Header />;
+  return (
+    <>
+      <Header />
+      <Footer />
+    </>
+  );
 }
 
 export default App;
